@@ -12,6 +12,7 @@ Try every question on your own first — the Answer Key is at the bottom, no pee
 A) `bool`  B) `int`  C) `str`  D) `NoneType`
 
 **2.** (Code Tracing) What prints?
+Integer
 ```python
 x = 10
 print(type(x))
