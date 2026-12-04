@@ -11,6 +11,8 @@ Try every question on your own first — the Answer Key is at the bottom, no pee
 **1.** (Multiple Choice) Which of these creates an empty list?
 A) `[]`  B) `{}`  C) `()`  D) `set()`
 
+A) `[]`
+
 **2.** (Code Tracing) What prints?
 ```python
 nums = [1, 2, 3]
@@ -18,7 +20,11 @@ nums.append(4)
 print(nums)
 ```
 
+`[1, 2, 3, 4]`
+
 **3.** (Short Answer) What's the difference between `.remove()` and `.pop()` on a list?
+
+`.remove(value)` deletes by value. `.pop(i)` deletes by index and returns the item.
 
 **4.** (Code Tracing) What prints?
 ```python
@@ -26,9 +32,15 @@ letters = ['a', 'b', 'c', 'd', 'e']
 print(letters[1:4])
 ```
 
+`['b', 'c', 'd']`
+
 **5.** (True/False) Lists preserve the order items were added in.
 
+True
+
 **6.** (Short Answer) You want a new list containing only the items from an existing list that meet some condition (like "score >= 60"). Describe the pattern you'd use to build it.
+
+Filter: start an empty list, loop, and `append` the items that pass the test.
 
 ---
 
@@ -37,7 +49,11 @@ print(letters[1:4])
 **7.** (Multiple Choice) Which of these creates a tuple containing exactly one item?
 A) `(5)`  B) `(5,)`  C) `[5]`  D) `tuple(5)`
 
+B) `(5,)`
+
 **8.** (True/False) You can change the value of an element inside a tuple after it's created.
+
+False
 
 **9.** (Code Tracing) What prints?
 ```python
@@ -46,7 +62,11 @@ x, y = point
 print(y, x)
 ```
 
+`7 3`
+
 **10.** (Short Answer) Why can tuples be used as dictionary keys, but lists cannot?
+
+Tuples are immutable, so they can be hashed. Lists can change, so they can't.
 
 **11.** (Code Tracing) What does `rest` equal?
 ```python
@@ -55,7 +75,11 @@ first, *rest = scores
 print(rest)
 ```
 
+`[90, 80, 70]`
+
 **12.** (Short Answer) When a function is defined with `def total(*args):`, what type of object is `args` inside the function?
+
+A tuple.
 
 ---
 
@@ -64,6 +88,8 @@ print(rest)
 **13.** (Multiple Choice) Which method safely retrieves a value without raising an error if the key is missing?
 A) `dict[key]`  B) `.get(key)`  C) `.pop(key)`  D) `.items()`
 
+B) `.get(key)`
+
 **14.** (Code Tracing) What prints (order doesn't matter)?
 ```python
 d = {'a': 1, 'b': 2}
@@ -71,15 +97,26 @@ for k, v in d.items():
     print(k, v)
 ```
 
+```text
+a 1
+b 2
+```
+
 **15.** (Short Answer) You have `names = ['Ana', 'Ben']` and `scores = [90, 85]`. Describe two different ways to combine them into a single dictionary.
 
+Loop with `zip`, or `dict(zip(names, scores))`.
+
 **16.** (True/False) A dictionary can have two identical keys with different values.
+
+False. The second write replaces the first.
 
 **17.** (Code Tracing) What prints?
 ```python
 student = {'name': 'Ana', 'grades': {'math': 90, 'art': 85}}
 print(student['grades']['math'])
 ```
+
+`90`
 
 ---
 
@@ -92,9 +129,15 @@ for n in range(5):
     squares.append(n ** 2)
 ```
 
+`squares = [n ** 2 for n in range(5)]`
+
 **19.** (Short Answer) What does `zip(names, scores)` produce when you loop over it?
 
+Pairs: `('Ana', 90)`, then `('Ben', 85)`.
+
 **20.** (Short Answer) What's one advantage of `collections.namedtuple` over a plain tuple?
+
+You can read fields by name, like `book.title`.
 
 ---
 
@@ -108,14 +151,20 @@ a.append(b)
 print(a)
 ```
 
+`[1, 2, [3, 4]]`
+
 **22.** (Multiple Choice) Given `a = [1, 2]` and `b = [3, 4]`, which produces `[1, 2, 3, 4]` **and** modifies `a` in place?
 A) `a + b`  B) `a.append(b)`  C) `a.extend(b)`  D) `a.append(*b)`
+
+C) `a.extend(b)`
 
 **23.** (Code Tracing) What prints?
 ```python
 grid = [[1, 2, 3], [4, 5, 6]]
 print(grid[1][0])
 ```
+
+`4`
 
 **24.** (Code Tracing) What prints?
 ```python
@@ -125,7 +174,11 @@ del items[0]
 print(items)
 ```
 
+`['c', 'd']`
+
 **25.** (Short Answer) Name one situation where `for i in range(len(mylist)):` is the right choice over `for item in mylist:`.
+
+When you need to change items in place by index.
 
 ---
 
@@ -140,7 +193,11 @@ people = [
 print(people[1]['major'])
 ```
 
+`Math`
+
 **27.** (Short Answer) You have a list of student records and want to change the major of the student in row 2. Assuming `roster` is the list, write the one line that does it.
+
+`roster[2]['major'] = 'CS'`
 
 **28.** (Code Tracing) What prints?
 ```python
@@ -150,9 +207,13 @@ by_row[0]['major'] = 'Data Science'
 print(roster[0]['major'])
 ```
 
+`Data Science`
+
 **29.** (Multiple Choice) In JSON, the value `null` becomes which Python value after `json.loads()`?
 A) `0`  B) `''`  C) `None`  D) `False`
 
+C) `None`
+
 **30.** (Short Answer) In a GeoJSON `Point`, the coordinates are written as `[-98.5, 33.9]`. Which number is the latitude?
 
-
+`33.9` (the second number)

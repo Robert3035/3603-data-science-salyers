@@ -10,6 +10,8 @@ Try every question on your own first. The Answer Key is at the bottom, so don't 
 
 **1.** (Short Answer) Why is `scores = [87, 91, 74]` better than `score1 = 87`, `score2 = 91`, `score3 = 74`? Give two reasons.
 
+One list can grow. One loop can handle every score.
+
 **2.** (Code Tracing) What prints?
 ```python
 scores = [87, 91, 74, 88, 95]
@@ -18,13 +20,21 @@ scores.remove(91)
 print(scores[1], scores[-1], len(scores))
 ```
 
+`74 60 5`
+
 **3.** (Multiple Choice) Which container fits "Student ID → GPA" best?
 A) list  B) tuple  C) dictionary  D) set
+
+C) dictionary
 
 **4.** (Multiple Choice) Which container fits "an RGB color" best?
 A) list  B) tuple  C) dictionary  D) set
 
+B) tuple
+
 **5.** (Short Answer) Give a better description of a tuple than "an immutable list."
+
+A fixed group of values, often of different meanings, that can be a dictionary key.
 
 **6.** (Code Tracing) What prints?
 ```python
@@ -32,6 +42,8 @@ a = {"OOP", "Database", "Algorithms"}
 b = {"Database", "Networks"}
 print(a & b)
 ```
+
+`{'Database'}`
 
 **7.** (Code Tracing) Evaluate one step at a time. What is the value?
 ```python
@@ -42,11 +54,15 @@ students = [
 students[-1]["name"][0]
 ```
 
+`'B'`
+
 ---
 
 ## Section B — Patterns
 
 **8.** (Short Answer) Accumulate and Count both start at `0`. What's the difference in how they update?
+
+Accumulate adds the value. Count adds `1`.
 
 **9.** (Code Tracing) What prints?
 ```python
@@ -58,10 +74,16 @@ for n in nums:
 print(x)
 ```
 
+`[-2, -5]`
+
 **10.** (Multiple Choice) Which pattern is question 9?
 A) Accumulate  B) Count  C) Filter  D) Best So Far
 
+C) Filter
+
 **11.** (Short Answer) When finding the maximum with the Best So Far pattern, why should `best` start at the first item instead of `0`?
+
+If every number is negative, `0` wins even though it isn't in the list.
 
 ---
 
@@ -73,7 +95,11 @@ def square(x):
     return x * x
 ```
 
+Nothing. `def` only defines the function.
+
 **13.** (Short Answer) In `def area(width, height):` and `area(3, 5)`, which are the parameters and which are the arguments?
+
+`width` and `height` are parameters. `3` and `5` are arguments.
 
 **14.** (Code Tracing) What prints?
 ```python
@@ -82,6 +108,8 @@ def square(x):
 
 print(square(3) + square(square(2)))
 ```
+
+`25`
 
 **15.** (Code Tracing) What prints? (Careful!)
 ```python
@@ -92,7 +120,14 @@ result = double(5)
 print(result)
 ```
 
+```text
+10
+None
+```
+
 **16.** (True/False) `print()` gives a value back to the program so it can be used in later calculations.
+
+False. It shows text and returns `None`.
 
 **17.** (Code Tracing) What prints?
 ```python
@@ -103,7 +138,11 @@ def check(x):
 print(check(1))
 ```
 
+`big`
+
 **18.** (Short Answer) Give three reasons functions are useful *besides* avoiding copy/paste.
+
+Naming, fix once, test one piece by itself.
 
 ---
 
@@ -118,6 +157,8 @@ def total(numbers):
         return result
 ```
 
+`return` is inside the loop, so it stops after the first number.
+
 **20.** (Code Tracing) What prints?
 ```python
 def add_one(values):
@@ -129,6 +170,8 @@ b = add_one(a)
 print(a)
 ```
 
+`[5, 1]`
+
 **21.** (Code Tracing) What prints?
 ```python
 nums = [3, 1, 2]
@@ -136,10 +179,16 @@ x = nums.sort()
 print(x, nums)
 ```
 
+`None [1, 2, 3]`
+
 **22.** (Multiple Choice) `frequency(["a", "b", "a"])` from Notebook 05 turns a list into a...
 A) number  B) bool  C) list  D) dictionary
 
+D) dictionary
+
 **23.** (Short Answer) Write the contract (IN / OUT / DOES) for a function `count_above(numbers, threshold)`.
+
+IN: a list of numbers and a cutoff. OUT: an int. DOES: counts how many numbers are above the cutoff.
 
 **24.** (Code Tracing) Given the functions from Notebook 06, what prints?
 ```python
@@ -147,3 +196,5 @@ numbers = [10, -3, 20, 30]
 clean = remove_negatives(numbers)
 print(above(clean, average(clean)))
 ```
+
+`[30]`
