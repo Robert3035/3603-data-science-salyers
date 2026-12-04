@@ -4,6 +4,13 @@ The course modules, in the order you should work through them. Each module build
 
 New to the course? Complete the setup guide in [`01-StartHere/`](../01-StartHere/) first.
 
+### Running notebooks in Cursor / VS Code
+
+1. Open this **repository folder** as the workspace (not an individual `.ipynb` file).
+2. Create and use the course `.venv` at the repo root ([Part 4](../01-StartHere/Part-04.md)); install packages from [`01-StartHere/requirements.txt`](../01-StartHere/requirements.txt) plus `ipykernel`.
+3. Select the notebook kernel **Python 3.13 (CMPS 3603 .venv)** (or `./.venv/bin/python`). Do not use Homebrew/system Python without `ipykernel`, GitHub Codespaces, or other remote Jupyter servers.
+4. For each notebook: **Restart kernel**, then **Run All**, then save.
+
 ---
 
 ## 🗺️ Modules
